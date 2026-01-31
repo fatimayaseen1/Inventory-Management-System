@@ -1,0 +1,8 @@
+﻿  IMPP.cpp
+C:\Users\Administrator\Downloads\project Invntory Management System\Project Invntory Management System\IMS\IMPP.cpp(164,5): warning C4102: 'Default': unreferenced label
+C:\Users\Administrator\Downloads\project Invntory Management System\Project Invntory Management System\IMS\IMPP.cpp(601,13): warning C4102: 'Default': unreferenced label
+C:\Users\Administrator\Downloads\project Invntory Management System\Project Invntory Management System\IMS\IMPP.cpp(1331,49): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  Source.cpp
+  Generating Code...
+  LINK : C:\Users\Administrator\Downloads\project Invntory Management System\Project Invntory Management System\x64\Debug\IMS.exe not found or not built by the last incremental link; performing full link
+  IMS.vcxproj -> C:\Users\Administrator\Downloads\project Invntory Management System\Project Invntory Management System\x64\Debug\IMS.exe
